@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+rustc-ice-*.txt
+
+# Puzzle inputs: the AoC author asks that they not be shared publicly
+**/input/*
+!**/input/.gitkeep
